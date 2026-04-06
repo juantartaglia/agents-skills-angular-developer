@@ -1,0 +1,7 @@
+name: angular-developer
+version: 1.0.0
+description: Angular development guidelines and architectural recommendations for components, forms, routing, DI, and best practices.
+author: Juan Manuel Tartaglia
+license: MIT
+type: skill
+target: all
